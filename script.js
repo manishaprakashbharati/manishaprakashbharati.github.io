@@ -29,7 +29,7 @@ if (/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(BACKEND)) {
     }
   };
   const counter = document.createElement('script');
-  counter.src = BACKEND + '?action=visit&sid=' + encodeURIComponent(sid);
+  counter.src = BACKEND + '?action=visit&visitId=' + encodeURIComponent(sid);
   counter.onerror = () => { document.getElementById('visit-status').textContent = 'Visit count temporarily unavailable.'; };
   document.head.append(counter);
 }
